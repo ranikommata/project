@@ -1,0 +1,6 @@
+,stuid,name,age,dept,marks,passed,grade,year,dob,birthyear,birthmonth,birthday
+0,101,a,20,CSE,88,True,A, 1st ,2025-07-31,2025,7,31
+1,102,b,21,IT,76,True,B,2nd,2005-12-06,2005,12,6
+2,103,c,19,CSE,55,False,F, 1st ,2003-12-10,2003,12,10
+3,104,d,22,IT,95,True,A+, 3rd ,2001-06-30,2001,6,30
+4,105,e,20,ECE,74,True,B, 1st ,2005-09-30,2005,9,30
